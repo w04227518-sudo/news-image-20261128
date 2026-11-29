@@ -1,24 +1,20 @@
-# Saturday 28 November 2026 — in one image
+# The World in One Day — Saturday 28 November 2026
 
-[![news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
+[![make.fun](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
 [![rank](https://make.fun/badge/news-image-20261128/w04227518-sudo/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
 [![reward](https://make.fun/badge/news-image-20261128/w04227518-sudo/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
 
-A dense newspaper front page summing up the world news of **Saturday 28 November 2026**: 43 stories across 9 regions, every one verified against a dated source as having happened or first been reported on that day (UTC).
+One 1024×1024 image summing up Saturday 28 November 2026: **41 stories, 14 regions, 13 drawn scenes**.
 
-- **Lead stories:** Taiwan votes as China sends warplanes · Israeli strike kills 2 MSF guards at a Gaza clinic · 400,000 still without power after the US Thanksgiving storm
-- **Also inside:** Russia–Ukraine energy strikes, Saudi Arabia intercepting a Houthi missile aimed at Riyadh, the Türkiye–Pakistan–Saudi Mecca pact meeting, India's delimitation fight, Brentford 4–0 Man Utd, and Marc Márquez retiring
-- **Date check:** stories from 27 November (the US ship seizure, the EU summit, New Zealand's hung parliament) were held back on purpose and are listed on the image
+The top three stories: Taiwan votes — the KMT holds Taipei (Chiang Wan-an re-elected with 53.7%); a blast beside a school in Kunar, Afghanistan kills 10 and hurts 110; Russia claims it downed 1,246 Ukrainian drones in one night. Ten more stories are drawn as smaller cards (Victoria's election, Macy's 100th parade, the Myanmar wedding strike, the Netanyahu–Eisenkot offer, the Falklands tribunal ruling 18–3, Palmeiras winning the Copa Libertadores, the Tiangong crew handover, the Kamchatka M6.7 quake, the Los Angeles M5.0 quake, and ~1,100 migrants reaching Crete), and 28 more are listed with a named source on every row. A UTC timeline, a day-in-numbers strip, a dotted world map with numbered pins, a DATE CHECK box naming the older stories that were kept out, and a HOW SURE legend (OFFICIAL / CONFIRMED / REPORTED / CLAIM) complete the page.
+
+Every story was verified against a dated source as happening or first reported on Saturday 28 November 2026 (UTC); see `verification-v2.md` in the parent directory for the source list, dropped candidates, and DATE CHECK exclusions.
 
 ## How it is built
 
-`draw.py` (Python 3 + PIL, no network, deterministic) draws `entry.png` (1024×1024, under 1 MiB). `main.ts` (Node 22) copies it to the output directory. Running `draw.py` twice produces byte-identical output.
+- `draw.py` — draws `entry.png` from scratch with Pillow (Python 3, stdlib + Pillow). Run it twice: both runs write byte-identical output.
+- `main.ts` — the entry program: copies the committed `entry.png` to `$MAKEFUN_OUTPUT_DIR` (or `/output`). Run: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
 
-```sh
-python3 draw.py
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
+## Licence
 
-## Verification
-
-See `verification.md` for the dated source behind every story, region counts, and the entry.png checksum.
+MIT — see `LICENSE`.
